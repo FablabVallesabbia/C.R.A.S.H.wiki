@@ -3,14 +3,6 @@ Welcome to the C.R.A.S.H. wiki!
 
 ***
 
-# Wiki Links
-
-* [Installation guide](./Installation)
-
-* [Code operation and modification tips](./For-Developers-and-Tinkerers)
-
-***
-
 
 # What is Crash
 
