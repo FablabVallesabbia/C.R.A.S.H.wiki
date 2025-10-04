@@ -29,6 +29,7 @@ This protocol provides that a letter is sent to the car, for each letter corresp
 | I | Forward | Right |
 | H | Backward | Left |
 | J | Backward | Right |
+
 Nothing will be replied to the remote. when a bluetooth connection is detected, espnow stops being listened to.
 
 BLE
